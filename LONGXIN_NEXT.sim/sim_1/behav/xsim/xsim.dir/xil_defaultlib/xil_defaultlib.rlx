@@ -1,0 +1,18 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sim_1/new/clock.v,1763023459,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/sram_ctrl33.v,,clock,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sim_1/new/sram_model.v,1763023410,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sim_1/new/tb.v,,sram_model,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sim_1/new/tb.v,1763023296,verilog,,,,tb,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/ip/pll_example/pll_example.v,1763119126,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Env_top.v,,pll_example,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/ip/pll_example/pll_example_clk_wiz.v,1763119126,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/ip/pll_example/pll_example.v,,pll_example_clk_wiz,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Env_top.v,1762841183,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_ctrl_1.v,,Env_top,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_ctrl.v,1763111612,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_multiplier_short_calcu.v,,Matrix_ctrl,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_ctrl_1.v,1763226397,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_multiplier_1.v,,Matrix_ctrl_1,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_multiplier.v,1763031729,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/User_top.v,,Matrix_multiplier,,,,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_multiplier_1.v,1763226160,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/User_top.v,,Matrix_multiplier_1,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/Matrix_multiplier_short_calcu.v,1763111486,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/User_top.v,,Matrix_multiplier_short_calcu,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/User_top.v,1763213237,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sim_1/new/clock.v,,User,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,
+D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sources_1/new/sram_ctrl33.v,1763116009,verilog,,D:/FPGA/LONGXIN_NEXT/LONGXIN_NEXT.srcs/sim_1/new/sram_model.v,,sram_ctrl33,,,../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example,,,,,

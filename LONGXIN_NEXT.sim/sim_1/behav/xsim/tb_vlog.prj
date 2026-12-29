@@ -1,0 +1,18 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example" \
+"../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example/pll_example_clk_wiz.v" \
+"../../../../LONGXIN_NEXT.srcs/sources_1/ip/pll_example/pll_example.v" \
+"../../../../LONGXIN_NEXT.srcs/sources_1/new/Env_top.v" \
+"../../../../LONGXIN_NEXT.srcs/sources_1/new/Matrix_ctrl_1.v" \
+"../../../../LONGXIN_NEXT.srcs/sources_1/new/Matrix_multiplier_1.v" \
+"../../../../LONGXIN_NEXT.srcs/sources_1/new/User_top.v" \
+"../../../../LONGXIN_NEXT.srcs/sim_1/new/clock.v" \
+"../../../../LONGXIN_NEXT.srcs/sources_1/new/sram_ctrl33.v" \
+"../../../../LONGXIN_NEXT.srcs/sim_1/new/sram_model.v" \
+"../../../../LONGXIN_NEXT.srcs/sim_1/new/tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

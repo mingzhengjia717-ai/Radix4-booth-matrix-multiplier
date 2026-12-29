@@ -1,0 +1,6 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+Failed to open BaseRAM init file
+BaseRAM Init Size(words):           0
+WARNING: Insufficient data from the input file for $fread
+ExtRAM Init Size(words):        2000
