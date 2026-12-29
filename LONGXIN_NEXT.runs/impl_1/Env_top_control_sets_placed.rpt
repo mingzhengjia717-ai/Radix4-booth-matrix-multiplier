@@ -1,0 +1,107 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Sun Nov 16 14:17:30 2025
+| Host         : Jared running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Env_top_control_sets_placed.rpt
+| Design       : Env_top
+| Device       : xc7a200t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    38 |
+| Unused register locations in slices containing registers |   169 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      2 |            1 |
+|      3 |            1 |
+|      5 |            1 |
+|      7 |            1 |
+|      9 |            1 |
+|    16+ |           33 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              25 |           17 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              55 |           47 |
+| Yes          | No                    | No                     |             105 |           57 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            3734 |         2225 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------------+----------------------------------------------------------------------------+------------------------------+------------------+----------------+
+|    Clock Signal    |                                Enable Signal                               |       Set/Reset Signal       | Slice Load Count | Bel Load Count |
++--------------------+----------------------------------------------------------------------------+------------------------------+------------------+----------------+
+|  clk_50M_IBUF_BUFG | User_/ext_ram_ctrl/we_to_sram_output_i_1__0_n_0                            |                              |                1 |              2 |
+|  clk_50M_IBUF_BUFG | User_/base_ram_ctrl/__2/i__n_0                                             |                              |                1 |              3 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/read_cnt[4]_i_1_n_0                                 | reset_btn_IBUF               |                2 |              5 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/Write_Finsh                                         | reset_btn_IBUF               |                3 |              7 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/write_cnt                                           | reset_btn_IBUF               |                3 |              9 |
+|  clk_50M_IBUF_BUFG | User_/base_ram_ctrl/__3/i__n_0                                             |                              |                5 |             20 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/addr_ext_ram[2]_i_1_n_0                             | reset_btn_IBUF               |                5 |             20 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/addr_base_ram[21]_i_1_n_0                           | reset_btn_IBUF               |                6 |             20 |
+|  clk_50M_IBUF_BUFG | timer_cnt                                                                  | FSM_onehot_state_reg_n_0_[0] |                6 |             24 |
+|  clk_50M_IBUF_BUFG |                                                                            |                              |               17 |             25 |
+|  clk_50M_IBUF_BUFG | User_/base_ram_ctrl/register_for_reading_data[27]_i_1_n_0                  |                              |               24 |             28 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/E[0]                                                | reset_btn_IBUF               |               14 |             32 |
+|  clk_50M_IBUF_BUFG | User_/ext_ram_ctrl/addr_ok_ext_ram                                         |                              |               26 |             52 |
+|  clk_50M_IBUF_BUFG |                                                                            | reset_btn_IBUF               |               47 |             55 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/C_1_2_Calcu_Start_reg_n_0                           | reset_btn_IBUF               |               16 |             58 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/Matrix_multiplier_1_inst/C_1_1_Calcu_finsh          | reset_btn_IBUF               |               36 |             58 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/C_1_1_Calcu_Start_reg_n_0                           | reset_btn_IBUF               |               15 |             58 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/Matrix_multiplier_1_inst/E[0]                       | reset_btn_IBUF               |               31 |             58 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/Matrix_multiplier_1_inst/C_1_3_Calcu_finsh_reg_0[0] | reset_btn_IBUF               |               26 |             58 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/C_1_3_Calcu_Start_reg_n_0                           | reset_btn_IBUF               |               17 |             58 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_2_2_reg                                           | reset_btn_IBUF               |               83 |             98 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_1_1_reg                                           | reset_btn_IBUF               |               92 |            101 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_1_2_reg                                           | reset_btn_IBUF               |               86 |            103 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_3_3_reg                                           | reset_btn_IBUF               |               92 |            105 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_4_2_reg                                           | reset_btn_IBUF               |               83 |            106 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_4_3_reg                                           | reset_btn_IBUF               |               92 |            108 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_4_1_reg                                           | reset_btn_IBUF               |               97 |            109 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_2_1_reg                                           | reset_btn_IBUF               |               97 |            109 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_3_1_reg                                           | reset_btn_IBUF               |               92 |            111 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_2_4_reg                                           | reset_btn_IBUF               |               92 |            111 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_3_4_reg                                           | reset_btn_IBUF               |               97 |            113 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_1_3_reg                                           | reset_btn_IBUF               |              103 |            113 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_3_2_reg                                           | reset_btn_IBUF               |               89 |            115 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_1_4_reg                                           | reset_btn_IBUF               |              102 |            116 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/A_2_3_reg                                           | reset_btn_IBUF               |              102 |            121 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/Read_BaseAddr                                       | reset_btn_IBUF               |               90 |            122 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/Matrix_multiplier_1_inst/C_1_1_Calcu_finsh_reg_0[0] | reset_btn_IBUF               |              352 |            754 |
+|  clk_50M_IBUF_BUFG | User_/Matrix_ctrl_inst/C_Others_Calcu_Start_reg_n_0                        | reset_btn_IBUF               |              204 |            754 |
++--------------------+----------------------------------------------------------------------------+------------------------------+------------------+----------------+
+
+
